@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="title">BMI Calculator</string>
+    <string name="enter_age">Enter Age (years)</string>
+    <string name="enter_height">Enter Height (m)</string>
+    <string name="enter_weight">Enter Weight (kg)</string>
+    <string name="calculate">Calculate BMI</string>
+    <string name="about_bmi">About BMI</string>
+    <string name="result">Result</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+</resources>

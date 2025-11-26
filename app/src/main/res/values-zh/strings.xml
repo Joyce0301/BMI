@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">身体质量指数计算器</string>
+    <string name="title">身体质量指数计算器</string>
+    <string name="enter_age">输入年龄（岁）</string>
+    <string name="enter_height">输入身高（米）</string>
+    <string name="enter_weight">输入体重（公斤）</string>
+    <string name="calculate">计算BMI</string>
+    <string name="about_bmi">关于BMI</string>
+    <string name="result">结果</string>
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+</resources>
